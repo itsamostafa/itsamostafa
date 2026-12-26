@@ -1,10 +1,12 @@
-<img src="assets/field.svg?v=2" width="100%" alt="Ahmed Mostafa, Product Builder. Two tiny robots toss a heart over a flower by a windmill at sunset.">
+<img src="assets/field.svg?v=3" width="100%" alt="Ahmed Mostafa, Product Builder. Two tiny robots toss a code token over a flower by a windmill at sunset.">
 
 I’m **Ahmed Mostafa**, a product builder with a background in embedded systems and wireless communications. I like working on the gap between getting a reading from a sensor and helping someone decide what to do next.
 
 That’s what drew me to **Greenony**. A soil report gives you numbers. If you’re growing crops, the question is simpler. *What does this field need, and how much?*
 
 ## From the field to the workbench
+
+<img src="assets/garden.svg" width="100%" alt="One robot sends a soil reading. Its partner waters the plant and a flower blooms.">
 
 | Project | What it does |
 | --- | --- |
@@ -14,28 +16,30 @@ That’s what drew me to **Greenony**. A soil report gives you numbers. If you�
 
 ## What I’m exploring
 
+<img src="assets/roadmap.svg" width="100%" alt="Two robots move a task from Now to Done and celebrate the check mark.">
+
 I’m growing my product management skills, especially how to turn competing requests into a roadmap. One question I keep coming back to is *what’s the smallest thing we could build to find out whether this helps someone?*
 
-<details>
-<summary><strong>Languages and tools</strong></summary>
+## Languages and tools
+
+<img src="assets/tools.svg" width="100%" alt="Two robots connect a chip to a terminal. A signal travels along the board and the code runs.">
 
 - **Embedded systems** · C, C++, AVR, Yocto
 - **Web and cloud** · Python, Django, Node.js, Google Cloud
 - **Data and modeling** · pandas, PyTorch, MATLAB
 
-</details>
+## Certifications
 
-<details>
-<summary><strong>Certifications</strong></summary>
+<img src="assets/awards.svg" width="100%" alt="The robots lift a trophy together under a shower of confetti.">
 
 - Professional Scrum Product Owner™ (PSPO)
 - Scrum Foundation Professional Certificate (SFPC™)
 - Google Project Management Professional Certificate
 - HCIA – Cloud Computing
 
-</details>
-
 ## What are you building?
+
+<img src="assets/contact.svg" width="100%" alt="Two robots exchange a message across a rooftop at night.">
 
 I’m open to collaborating on web development and product management. If you’re deciding what to build first or working through a tricky hardware problem, [send me a note](mailto:ahmed.mostafa.works@gmail.com).
 
