@@ -156,9 +156,7 @@
 <text x="16" y="50" fill="#fff2ce" font-size="16" textLength="127" lengthAdjust="spacingAndGlyphs">Ahmed Mostafa</text>
 <text x="17" y="65" fill="#86e5bb" font-size="8" letter-spacing="1.4">PRODUCT BUILDER</text>
 </g><g fill="#ffbc74" transform="translate(17 24)">
-<path id="heart" d="M0 1h1V0h2v1h1V0h2v1h1v2H6v1H5v1H4v1H3V5H2V4H1V3H0z"/>
-<use href="#heart" x="10"/><use href="#heart" x="20"/>
-</g>
+<path d="M0 0h3v2h2v2h2v2H5v2H3v2H0V8h2V6h2V4H2V2H0zM10 8h10v2H10z" transform="translate(0 -4)"/> </g>
 <style>
 @media (prefers-reduced-motion:no-preference){
 #gift{animation:toss 5s linear infinite}
@@ -202,9 +200,10 @@
 <g id="leftBot"><use href="#bot" x="227" y="51" color="#56e3c3"/></g>
 <g id="rightBot"><use href="#bot" transform="translate(307 51) scale(-1 1)" color="#ffac54"/></g>
 <g id="gift" transform="translate(263 40)">
-<path fill="#541c47" d="M0 1h1V0h3v1h1V0h3v1h1v4H8v1H7v1H6v1H5v1H4V8H3V7H2V6H1V5H0z"/>
-<path fill="#ff5674" d="M1 2h1V1h2v1h1V1h2v1h1v2H7v1H6v1H5v1H4V6H3V5H2V4H1z"/>
-<path fill="#fff4bf" d="M2 2h2v1H2z"/></g>
+<path fill="#332049" d="M-2 -2h13v2h2v9h-2v2H-2V9h-2V0h2z"/>
+<path fill="#ffbc4c" d="M-1 -1h11v2h2v7h-2v2H-1V8h-2V1h2z"/>
+<path fill="#fff4bd" d="M-1 0h10v1H-1z"/>
+<path fill="#52294b" d="M2 2h2v1H2v1H1v1h1v1h2v1H2V6H0V5h-1V4h1V3h2zM5 2h2v1h2v1h1v1H9v1H7v1H5V6h2V5h1V4H7V3H5z"/></g>
 <path fill="#9bf386" d="M266 88V77h2v11zm0-3h-4v-2h-2v-2h4v2h2zm2-3v-2h2v-2h4v2h-2v2z"/>
 <path fill="#ffbe53" d="M265 72h4v2h2v3h-2v2h-4v-2h-2v-3h2z"/>
 <path fill="#9b4054" d="M266 74h2v3h-2z"/>
