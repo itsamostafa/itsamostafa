@@ -1,46 +1,42 @@
-<img src="assets/field.svg?v=3" width="100%" alt="Ahmed Mostafa, Product Builder. Two tiny robots toss a code token over a flower by a windmill at sunset.">
+<p align="center">
+  <img src="assets/field.svg" width="100%" alt="A small pixel-art scene with two robots passing a piece of code across a field at sunset.">
+</p>
 
-I’m **Ahmed Mostafa**, a product builder with a background in embedded systems and wireless communications. I like working on the gap between getting a reading from a sensor and helping someone decide what to do next.
+I'm **Ahmed Mostafa**, a forward-deployed engineer and product builder. I work where business problems meet working software.
 
-That’s what drew me to **Greenony**. A soil report gives you numbers. If you’re growing crops, the question is simpler. *What does this field need, and how much?*
+I start with the people doing the work, not a feature list. I follow the messy steps, find the decision or handoff that keeps slowing everyone down, and build something small enough to put in their hands. Then I test it, change what doesn't work, and stay close to the outcome.
 
-## From the field to the workbench
+My background crosses product ownership, fintech, web development, and embedded engineering. I like being able to ask *why are we building this?* and then open the editor to help build it.
 
-<img src="assets/garden.svg" width="100%" alt="One robot sends a soil reading. Its partner waters the plant and a flower blooms.">
+### Things I've built
 
-| Project | What it does |
+| Project | The problem I went after |
 | --- | --- |
-| [**Greenony**](https://github.com/itsamostafa/Greenony) | Keeps a record for each plot and uses soil analysis to recommend which nutrients to add and in what quantities. |
-| [**Fan controller**](https://github.com/itsamostafa/Fan-Controller-system-based-on-ATmega32) | Reads an LM35 temperature sensor, adjusts fan speed automatically, and shows the temperature and fan status on an LCD. |
-| [**Digital voltmeter**](https://github.com/itsamostafa/Digital-Voltmeter) | Measures up to 25 V with an ATmega32 by scaling the input to the chip’s 5 V range, then displays the original voltage. |
+| [**SpecCheck**](https://github.com/itsamostafa/spec-check) · [Live demo](https://itsamostafa.github.io/spec-check/) | Requirements can sound complete until someone tries to build them. SpecCheck turns feature stories into interactive prototypes and reviews acceptance criteria, open questions, and edge cases. |
+| [**SpecCheck for Spec Kit**](https://github.com/itsamostafa/spec-kit-speccheck) | Before development starts, which decisions still need a product owner? A Spec Kit extension that reviews specifications and surfaces traceable questions and test scenarios without inventing missing business rules. |
+| [**SheGlow**](https://github.com/itsamostafa/SheGlow) | An e-commerce product built with Django, with storefront, product, order, and analytics modules. A practical exercise in connecting a customer journey to the system behind it. |
 
-## What I’m exploring
+### How I work
 
-<img src="assets/roadmap.svg" width="100%" alt="Two robots move a task from Now to Done and celebrate the check mark.">
+<p align="center">
+  <img src="assets/roadmap.svg" width="100%" alt="Two pixel-art robots move a task through a simple board, from Now to Done.">
+</p>
 
-I’m growing my product management skills, especially how to turn competing requests into a roadmap. One question I keep coming back to is *what’s the smallest thing we could build to find out whether this helps someone?*
+**Understand the real workflow → Make the trade-offs → Build a working slice → Test it with people → Improve it.**
 
-## Languages and tools
+I use AI-assisted development to move faster, not to outsource judgment. Unclear requirements still need questions. Generated code still needs review. And a demo is only useful when it helps someone make a better decision.
 
-<img src="assets/tools.svg" width="100%" alt="Two robots connect a chip to a terminal. A signal travels along the board and the code runs.">
+### My workbench
 
-- **Embedded systems** · C, C++, AVR, Yocto
-- **Web and cloud** · Python, Django, Node.js, Google Cloud
-- **Data and modeling** · pandas, PyTorch, MATLAB
+**Product:** Discovery, roadmaps, business analysis, acceptance criteria, Scrum  
+**Build:** Python, Django, Node.js, JavaScript, C/C++, Git  
+**Systems:** APIs, Google Cloud, Linux, embedded systems  
+**AI & data:** AI-assisted development, pandas, PyTorch
 
-## Certifications
+### What are you trying to make work?
 
-<img src="assets/awards.svg" width="100%" alt="The robots lift a trophy together under a shower of confetti.">
+If you've got a difficult workflow, an unfinished product idea, or a small problem worth shipping a solution for, I'd like to hear about it.
 
-- Professional Scrum Product Owner™ (PSPO)
-- Scrum Foundation Professional Certificate (SFPC™)
-- Google Project Management Professional Certificate
-- HCIA – Cloud Computing
+[**Portfolio**](https://itsamostafa.github.io/) · [**LinkedIn**](https://linkedin.com/in/eng-ahmedmostafa) · [**Email me**](mailto:ahmed.mostafa.works@gmail.com)
 
-## What are you building?
-
-<img src="assets/contact.svg" width="100%" alt="Two robots exchange a message across a rooftop at night.">
-
-I’m open to collaborating on web development and product management. If you’re deciding what to build first or working through a tricky hardware problem, [send me a note](mailto:ahmed.mostafa.works@gmail.com).
-
-[LinkedIn](https://linkedin.com/in/eng-ahmedmostafa) · [Stack Overflow](https://stackoverflow.com/users/20981169/ahmed-mostafa) · [ahmed.mostafa.works@gmail.com](mailto:ahmed.mostafa.works@gmail.com)
+![Visitor count](https://komarev.com/ghpvc/?username=itsamostafa&color=777777&style=flat-square&label=visitors)
