@@ -39,4 +39,6 @@ If you've got a difficult workflow, an unfinished product idea, or a small probl
 
 [**Portfolio**](https://itsamostafa.github.io/) · [**LinkedIn**](https://linkedin.com/in/eng-ahmedmostafa) · [**Email me**](mailto:ahmed.mostafa.works@gmail.com)
 
+[![Book a Meeting](https://img.shields.io/badge/Book%20a%20Meeting-006BFF?style=for-the-badge&logo=calendly&logoColor=white)](https://calendly.com/ahmed-mostafa-works/30min)
+
 ![Visitor count](https://komarev.com/ghpvc/?username=itsamostafa&color=777777&style=flat-square&label=visitors)
