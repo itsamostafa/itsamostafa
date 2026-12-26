@@ -1,4 +1,4 @@
-<img src="assets/field.svg" width="100%" alt="Ahmed Mostafa, Product Builder. A pixel-art windmill turns above green fields at sunset.">
+<img src="assets/field.svg" width="100%" alt="Ahmed Mostafa, Product Builder. Pixel portrait of Ahmed in a suit and red tie beside a windmill at sunset.">
 
 I’m **Ahmed Mostafa**, a product builder with a background in embedded systems and wireless communications. I like working on the gap between getting a reading from a sensor and helping someone decide what to do next.
 
